@@ -1,0 +1,4 @@
+.venv/
+stickers/
+*.webp
+contents.json
